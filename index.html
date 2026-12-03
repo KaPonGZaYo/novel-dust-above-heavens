@@ -21,7 +21,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Charm:wght@700&family=Sarabun:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&text=%E3%80%8A%E3%80%8B%E4%B8%8A%E4%B8%8B%E4%B8%9C%E4%B9%9D%E4%BA%91%E4%BA%AC%E4%BD%9B%E5%82%85%E5%84%92%E5%85%B3%E5%88%B9%E5%89%91%E5%8C%97%E5%8F%8C%E5%90%B4%E5%9C%B0%E5%A0%A1%E5%A2%83%E5%A3%81%E5%A4%A7%E5%A4%A9%E5%AE%89%E5%AE%8B%E5%AE%97%E5%AE%AB%E5%AF%92%E5%B0%8A%E5%B0%8F%E5%B0%98%E5%B2%A9%E5%BA%95%E5%BE%90%E6%84%8F%E6%97%A0%E6%9D%8E%E6%9F%B3%E6%A5%BC%E6%AE%BF%E6%B0%B4%E6%B1%90%E6%B2%A7%E6%B6%A7%E6%B8%8A%E7%87%95%E7%8E%89%E7%9F%B3%E7%A5%96%E7%AC%AC%E7%BA%A2%E7%BB%9F%E8%8B%8D%E8%8B%8F%E8%8D%A3%E8%93%89%E8%AF%86%E8%AF%A1%E9%87%91%E9%92%9F%E9%93%81%E9%95%BF%E9%98%B3%E9%99%88%E9%9B%AA%E9%9D%92%E9%9D%96%E9%A1%BE%E9%A2%86%E9%AA%A8%E9%B8%A6%E9%B8%BE%E9%B9%B0%E9%BB%91&display=swap" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&text=%E3%80%8A%E3%80%8B%E4%B8%8A%E4%B8%8B%E4%B8%8D%E4%B8%9C%E4%B9%9D%E4%BA%91%E4%BA%AC%E4%BD%9B%E5%82%85%E5%84%92%E5%85%B3%E5%86%AF%E5%88%B9%E5%89%91%E5%8C%97%E5%8F%8C%E5%90%B4%E5%9C%B0%E5%A0%A1%E5%A2%83%E5%A2%A8%E5%A3%81%E5%A4%A7%E5%A4%A9%E5%A4%B4%E5%AE%89%E5%AE%8B%E5%AE%97%E5%AE%AB%E5%AF%92%E5%B0%8A%E5%B0%8F%E5%B0%98%E5%B2%A9%E5%B9%B3%E5%BA%95%E5%BE%90%E6%84%8F%E6%97%A0%E6%9D%8E%E6%9F%B3%E6%A5%BC%E6%AE%BF%E6%B0%B4%E6%B1%90%E6%B2%A7%E6%B6%A7%E6%B6%AF%E6%B8%85%E6%B8%8A%E7%87%95%E7%8E%84%E7%8E%89%E7%99%BD%E7%9F%B3%E7%A5%96%E7%AC%AC%E7%BA%A2%E7%BB%9F%E8%80%81%E8%8B%8D%E8%8B%8F%E8%8D%A3%E8%93%89%E8%AF%86%E8%AF%A1%E9%87%91%E9%92%9F%E9%93%81%E9%95%BF%E9%98%B3%E9%99%88%E9%9B%AA%E9%9D%92%E9%9D%96%E9%A1%BE%E9%A2%86%E9%AA%A8%E9%B3%9E%E9%B8%A6%E9%B8%BE%E9%B9%B0%E9%BB%91%E9%BD%90&display=swap" media="print" onload="this.media='all'">
     <noscript>
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Charm:wght@700&family=Sarabun:wght@400;500;600;700&display=swap">
     </noscript>
@@ -474,6 +474,7 @@
         .role-main { background: rgba(180, 134, 54, 0.85); color: #141210; }
         .role-heroine { background: rgba(74, 132, 168, 0.85); color: #f4f8fb; }
         .role-pillar { background: rgba(138, 86, 172, 0.85); color: #f8f2ff; }
+        .role-wildcard { background: rgba(46, 138, 124, 0.88); color: #ecfffb; }
         .role-antagonist { background: rgba(168, 48, 48, 0.88); color: #ffecec; }
         .char-img-caption {
             position: absolute;
@@ -1171,10 +1172,11 @@
                 <p class="sec-desc">โฉมหน้าเหล่าผู้เดินหมากแห่งเก้าแคว้น — คลิกที่ภาพตัวละครเพื่อเปิดอ่านแฟ้มประวัติเต็มและตอนเปิดตัว</p>
             </div>
             <div class="char-filters" id="charFilters">
-                <button class="char-filter-btn active" onclick="filterCharacters('all', this)">ทั้งหมด (18)</button>
+                <button class="char-filter-btn active" onclick="filterCharacters('all', this)">ทั้งหมด (23)</button>
                 <button class="char-filter-btn" onclick="filterCharacters('main', this)">ตัวเอก &amp; สหาย (5)</button>
                 <button class="char-filter-btn" onclick="filterCharacters('heroine', this)">สตรีเคียงชะตา (3)</button>
                 <button class="char-filter-btn" onclick="filterCharacters('pillar', this)">๕ เสาหลัก &amp; ยอดคน (6)</button>
+                <button class="char-filter-btn" onclick="filterCharacters('wildcard', this)">นอกกระดาน &amp; คู่แข่ง (5)</button>
                 <button class="char-filter-btn" onclick="filterCharacters('antagonist', this)">ฝ่ายปฏิปักษ์ (4)</button>
             </div>
             <div class="char-grid" id="charGrid"></div>
@@ -1736,6 +1738,86 @@
                 img: 'portraits/Wu_Tianyang.webp',
                 quote: '“สำนักศิลาครามตกต่ำลงทุกวัน... มีเพียงข้าเท่านั้นที่คู่ควรจะขึ้นนั่งบัลลังก์เจ้าสำนัก!”',
                 bio: 'อดีตรองเจ้าสำนักกระบี่ศิลาครามผู้ทะเยอทะยานและเจ้าเล่ห์ สมคบคิดกับผู้อาวุโสหานเจิ้นวางยาพิษหลิวชางหยวนเพื่อชิงอำนาจ ทว่าถูกกู้ฉางอันเปิดโปงหลักฐานจนพ่ายแพ้และถูกทำลายวรยุทธ์คุมตัวส่งทางการ'
+            },
+            {
+                id: 'qi_wuya',
+                group: 'wildcard',
+                roleTag: 'นอกกระดาน · คู่แข่งวู่ฟู',
+                roleClass: 'role-wildcard',
+                name: 'ฉีอู๋ย่า',
+                cn: '齐无涯',
+                epithet: 'หมัดเท้าเปล่าไร้ขอบเขต · คู่ปรับวิถีกายเนื้อ',
+                realm: 'สายกายเนื้อ (วู่ฟู) · ขอบเขตถ่ายโลหิตสมบูรณ์ (เติบโตคู่พระเอก)',
+                weapon: 'หมัดเปล่าบริสุทธิ์ · เก้ากระบวนหมัดทลายศิลา · ฝีเท้าคลื่นนิ่ง',
+                debut: 'ม้วนที่ ๒ (เตรียมเปิดตัวในดินแดนตอนกลาง)',
+                debutCh: 0,
+                img: 'portraits/Qi_Wuya.webp',
+                quote: '“ฟ้าดินไม่ให้รากปราณ มิใช่คำสาปและมิใช่ความเมตตา มันเพียงบอกข้าว่า—หากอยากยืนบนยอดเขา จงใช้สองเท้าของตัวเองเดินขึ้นไป”',
+                bio: 'วู่ฟูหนุ่มวัยยี่สิบผู้ไร้รากปราณ ไร้สำนัก และไร้สมบัติโบราณ บรรลุวิถีกายเนื้อด้วยวินัยหมัดเพียวๆ จากหมู่บ้านเหมืองหินแคว้นตงโจว เป็นกระจกสะท้อนและคู่แข่งตลอดกาลที่ผลักดันกู้ฉางอันในเชิงหมัดบริสุทธิ์'
+            },
+            {
+                id: 'mo_qingxuan',
+                group: 'wildcard',
+                roleTag: 'นอกกระดาน · ผู้เล่นหมาก',
+                roleClass: 'role-wildcard',
+                name: 'ม่อชิงเสวียน',
+                cn: '墨清玄',
+                epithet: 'ซินแสม่อ · หมากสามอีแปะ',
+                realm: 'สายฝึกปราณ · ขอบเขตปราชญ์สนธยา (อิสระ)',
+                weapon: 'พัดกระดาษขาดพับมิติ · เนตรอ่านเส้นชะตา · ค่ายกลดาราศาสตร์',
+                debut: 'ม้วนที่ ๒ (เตรียมปรากฏกาย ณ เมืองท่าหลิ่วชิง)',
+                debutCh: 0,
+                img: 'portraits/Mo_Qingxuan.webp',
+                quote: '“ทั้งห้าคนบนยอดเขานึกว่าตนเองคือผู้เดินหมาก แต่แท้จริงแล้วกระดานต่างหากที่กำลังแตกร้าว”',
+                bio: 'บัณฑิตหนุ่มพัดกระดาษขาดผู้ตั้งซุ้มทายชะตาสามอีแปะตามสะพานหินและตลาดเมืองใหญ่ ยิ้มอ่อนโยนทว่าแววตาลึกไร้ก้นบึ้ง แอบโยนตัวแปรป่วนกระดานห้าเสาหลัก และมองเห็นกู้ฉางอันเป็นหยดหมึกดำไร้เส้นชะตาที่อ่านไม่ออก'
+            },
+            {
+                id: 'feng_buping',
+                group: 'wildcard',
+                roleTag: 'นอกกระดาน · จอมกระบี่พเนจร',
+                roleClass: 'role-wildcard',
+                name: 'เฝิงปู้ผิง',
+                cn: '冯不平',
+                epithet: 'อาเก้า · ขี้เมากระบี่สนิม',
+                realm: 'สายกระบี่อิสระ · ทลายภพปลาย–ปราชญ์สนธยาต้น',
+                weapon: 'กระบี่เหล็กขึ้นสนิมพันผ้า · หนึ่งกระบี่ไม่เที่ยงธรรม · ตะเกียบไม้',
+                debut: 'ม้วนที่ ๒ (เตรียมเปิดตัวในดินแดนตอนกลาง)',
+                debutCh: 0,
+                img: 'portraits/Feng_Buping.webp',
+                quote: '“กระบี่มีไว้ฟันความอยุติธรรมในแผ่นดิน ไม่ใช่มีไว้เฝ้าเหมืองศิลาปราณให้คนแก่บนยอดเขา!”',
+                bio: 'อดีตยอดกระบี่ที่ฉีกหน้ายอดเขาเมฆาครามลงมาพเนจรดื่มเหล้านับพันปี เกลียดความเสแสร้งของคนบนเขา ชอบเบี้ยวหนี้โรงเตี๊ยมและแกล้งเสี่ยวกู่ แต่พร้อมตบยอดฝีมือขี้เก๊กปลิวด้วยตะเกียบคู่เดียวเมื่อเห็นความอยุติธรรม'
+            },
+            {
+                id: 'old_man_xu',
+                group: 'wildcard',
+                roleTag: 'นอกกระดาน · ยอดคนซ่อนคม',
+                roleClass: 'role-wildcard',
+                name: 'เฒ่าสวี',
+                cn: '徐老头',
+                epithet: 'เฒ่าแจวเรือแห่งคุ้งน้ำต้าเจียง',
+                realm: 'อดีตวู่ฟูระดับกายไร้รั่วปลาย – เทวะกำเนิดต้น (วางมือ)',
+                weapon: 'ไม้พายไม้ไผ่ · ฝ่ามือแยกคลื่นต้าเจียง',
+                debut: 'ม้วนที่ ๒ (เตรียมเปิดตัวริมคุ้งน้ำต้าเจียง)',
+                debutCh: 0,
+                img: 'portraits/Old_Man_Xu.webp',
+                quote: '“หมัดที่แข็งแกร่งที่สุดในใต้หล้า คือหมัดที่ผ่านกองซากศพมามากมายแล้ว ยังจับไม้พายส่งคนธรรมดาข้ามฝั่งได้โดยมือไม่สั่น”',
+                bio: 'ชายชราหลังค่อมผู้สวมเสื้อคลุมฟางและขาดสองนิ้วมือซ้ายจากสมรภูมิโบราณ วางดาบจากแนวแดนสนธยามานับร้อยปีเพื่อแจวเรือข้ามฟากให้ชาวบ้านริมแม่น้ำต้าเจียง เป็นหลักยึดความเป็นมนุษย์ที่ย้ำเตือนกู้ฉางอัน'
+            },
+            {
+                id: 'bai_lin',
+                group: 'wildcard',
+                roleTag: 'นอกกระดาน · อสูรบรรพกาล',
+                roleClass: 'role-wildcard',
+                name: 'ไป๋หลิน',
+                cn: '白鳞',
+                epithet: 'เฒ่าเกล็ดหิมะแห่งเกาะหมอกเกลือ',
+                realm: 'อสูรบรรพกาลระดับเจ็ดผู้ทรงปัญญา (เทียบเท่าปราชญ์สนธยา)',
+                weapon: 'เกล็ดน้ำแข็งบรรพกาล · พลังปราณสมุทรบริสุทธิ์',
+                debut: 'ม้วนที่ ๓ (เตรียมเปิดตัว ณ ทะเลใต้หมู่เกาะหมื่นลี้)',
+                debutCh: 0,
+                img: 'portraits/Bai_Lin.webp',
+                quote: '“นกสอดแนมแห่งรุ่งอรุณยังเหลือรอดมาถึงยุคนี้เชียวหรือ... โลกภายนอกเปลี่ยนไปถึงเพียงใดแล้ว”',
+                bio: 'อสูรบรรพกาลผู้ทรงปัญญาหนึ่งในไม่กี่ตนที่รอดพ้นจากความบ้าคลั่งแห่งหมอกสนธยาด้วยการผนึกตนในถ้ำผลึกเกลือสมุทรนอกร่องน้ำทะเลใต้ เป็นพยานมีชีวิตแห่งยุคบรรพกาลที่จดจำโครงสร้างของเสี่ยวกู่ได้ทันที'
             }
         ];
 
