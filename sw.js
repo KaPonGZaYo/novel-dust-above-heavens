@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'dust-above-heavens-shell-v53';
+const SHELL_CACHE = 'dust-above-heavens-shell-v54';
 const DATA_CACHE = 'dust-above-heavens-data-v2';
 
 // Core lightweight app shell cached on install
